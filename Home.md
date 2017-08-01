@@ -3,10 +3,10 @@ Welcome to the pynab_search wiki!
 ## Installation on nginx
 
 I added the following to a file /etc/nginx/available/pynab
-> upstream _pynab {
+> 
+upstream _pynab {
     server unix:/var/run/uwsgi/app/pynab/socket;
 }
-
 server {
     listen 8082;
     server_name server.lan;
