@@ -10,7 +10,6 @@ upstream _pynab {
 server {
     listen 8082;
     server_name server.lan;
-
     location / {
             try_files $uri @uwsgi;
     }
